@@ -1,0 +1,2 @@
+# networkwalks-B084-week2-Cybersecurity-Project-Module1-Penetration-Testing-Project
+Completed Week 4 of NetworkWalks cybersecurity training, focusing on SQL Injection testing, PDF password security analysis, hash extraction, and directory enumeration using Gobuster. Gained practical knowledge of web application vulnerabilities, information disclosure, and security assessment techniques in a training environment.
